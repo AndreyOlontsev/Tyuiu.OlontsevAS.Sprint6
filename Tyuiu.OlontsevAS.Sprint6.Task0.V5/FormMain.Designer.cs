@@ -92,35 +92,26 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task0.V5
             textBoxResult_OAS.TabIndex = 0;
             textBoxResult_OAS.TextAlign = HorizontalAlignment.Center;
             // buttonDone_OAS
-            buttonDone_OAS.BackColor = Color.DarkOrange;
-            buttonDone_OAS.FlatStyle = FlatStyle.Flat;
-            buttonDone_OAS.FlatAppearance.BorderSize = 0;
             buttonDone_OAS.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
-            buttonDone_OAS.ForeColor = Color.White;
             buttonDone_OAS.Location = new Point(16, 228);
             buttonDone_OAS.Name = "buttonDone_OAS";
             buttonDone_OAS.Size = new Size(340, 38);
             buttonDone_OAS.TabIndex = 3;
             buttonDone_OAS.Text = "Выполнить";
-            buttonDone_OAS.UseVisualStyleBackColor = false;
+            buttonDone_OAS.UseVisualStyleBackColor = true;
             buttonDone_OAS.Click += buttonDone_OAS_Click;
             // buttonHelp_OAS
-            buttonHelp_OAS.BackColor = Color.DimGray;
-            buttonHelp_OAS.FlatStyle = FlatStyle.Flat;
-            buttonHelp_OAS.FlatAppearance.BorderSize = 0;
             buttonHelp_OAS.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
-            buttonHelp_OAS.ForeColor = Color.White;
             buttonHelp_OAS.Location = new Point(368, 228);
             buttonHelp_OAS.Name = "buttonHelp_OAS";
             buttonHelp_OAS.Size = new Size(116, 38);
             buttonHelp_OAS.TabIndex = 4;
             buttonHelp_OAS.Text = "Справка";
-            buttonHelp_OAS.UseVisualStyleBackColor = false;
+            buttonHelp_OAS.UseVisualStyleBackColor = true;
             buttonHelp_OAS.Click += buttonHelp_OAS_Click;
             // FormMain
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.WhiteSmoke;
             ClientSize = new Size(500, 282);
             Controls.Add(buttonHelp_OAS);
             Controls.Add(buttonDone_OAS);

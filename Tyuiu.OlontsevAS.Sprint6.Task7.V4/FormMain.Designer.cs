@@ -41,8 +41,8 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task7.V4
             // saveFileDialogMatrix_OAS
             saveFileDialogMatrix_OAS.Filter = "CSV файлы (*.csv)|*.csv|Все файлы (*.*)|*.*";
             // panelTop_OAS
-            panelTop_OAS.Controls.Add(flowLayoutPanelButtons_OAS);
             panelTop_OAS.Controls.Add(groupBoxTask_OAS);
+            panelTop_OAS.Controls.Add(flowLayoutPanelButtons_OAS);
             panelTop_OAS.Dock = DockStyle.Top;
             panelTop_OAS.Location = new Point(0, 0);
             panelTop_OAS.Padding = new Padding(12, 10, 12, 6);
@@ -68,50 +68,34 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task7.V4
             flowLayoutPanelButtons_OAS.Size = new Size(368, 102);
             flowLayoutPanelButtons_OAS.WrapContents = true;
             // buttonOpenFile_OAS
-            buttonOpenFile_OAS.BackColor = Color.FromArgb(70, 130, 180);
-            buttonOpenFile_OAS.FlatStyle = FlatStyle.Flat;
-            buttonOpenFile_OAS.FlatAppearance.BorderSize = 0;
             buttonOpenFile_OAS.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            buttonOpenFile_OAS.ForeColor = Color.White;
             buttonOpenFile_OAS.Margin = new Padding(4);
             buttonOpenFile_OAS.Size = new Size(170, 34);
             buttonOpenFile_OAS.Text = "Открыть файл";
-            buttonOpenFile_OAS.UseVisualStyleBackColor = false;
+            buttonOpenFile_OAS.UseVisualStyleBackColor = true;
             buttonOpenFile_OAS.Click += buttonOpenFile_OAS_Click;
             // buttonDone_OAS
-            buttonDone_OAS.BackColor = Color.DarkOrange;
             buttonDone_OAS.Enabled = false;
-            buttonDone_OAS.FlatStyle = FlatStyle.Flat;
-            buttonDone_OAS.FlatAppearance.BorderSize = 0;
             buttonDone_OAS.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            buttonDone_OAS.ForeColor = Color.White;
             buttonDone_OAS.Margin = new Padding(4);
             buttonDone_OAS.Size = new Size(170, 34);
             buttonDone_OAS.Text = "Выполнить";
-            buttonDone_OAS.UseVisualStyleBackColor = false;
+            buttonDone_OAS.UseVisualStyleBackColor = true;
             buttonDone_OAS.Click += buttonDone_OAS_Click;
             // buttonSaveFile_OAS
-            buttonSaveFile_OAS.BackColor = Color.SeaGreen;
             buttonSaveFile_OAS.Enabled = false;
-            buttonSaveFile_OAS.FlatStyle = FlatStyle.Flat;
-            buttonSaveFile_OAS.FlatAppearance.BorderSize = 0;
             buttonSaveFile_OAS.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            buttonSaveFile_OAS.ForeColor = Color.White;
             buttonSaveFile_OAS.Margin = new Padding(4);
             buttonSaveFile_OAS.Size = new Size(170, 34);
             buttonSaveFile_OAS.Text = "Сохранить файл";
-            buttonSaveFile_OAS.UseVisualStyleBackColor = false;
+            buttonSaveFile_OAS.UseVisualStyleBackColor = true;
             buttonSaveFile_OAS.Click += buttonSaveFile_OAS_Click;
             // buttonHelp_OAS
-            buttonHelp_OAS.BackColor = Color.DimGray;
-            buttonHelp_OAS.FlatStyle = FlatStyle.Flat;
-            buttonHelp_OAS.FlatAppearance.BorderSize = 0;
             buttonHelp_OAS.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            buttonHelp_OAS.ForeColor = Color.White;
             buttonHelp_OAS.Margin = new Padding(4);
             buttonHelp_OAS.Size = new Size(170, 34);
             buttonHelp_OAS.Text = "Справка";
-            buttonHelp_OAS.UseVisualStyleBackColor = false;
+            buttonHelp_OAS.UseVisualStyleBackColor = true;
             buttonHelp_OAS.Click += buttonHelp_OAS_Click;
             // tableLayoutPanelGrids_OAS
             tableLayoutPanelGrids_OAS.ColumnCount = 2;
@@ -158,7 +142,6 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task7.V4
             // FormMain
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.WhiteSmoke;
             ClientSize = new Size(884, 512);
             Controls.Add(tableLayoutPanelGrids_OAS);
             Controls.Add(panelTop_OAS);

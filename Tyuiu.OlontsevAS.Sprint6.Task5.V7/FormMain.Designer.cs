@@ -84,42 +84,29 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task5.V7
             series1.Name = "Значения";
             chartDiag_OAS.Series.Add(series1);
             // buttonDone_OAS
-            buttonDone_OAS.BackColor = Color.DarkOrange;
-            buttonDone_OAS.FlatStyle = FlatStyle.Flat;
-            buttonDone_OAS.FlatAppearance.BorderSize = 0;
             buttonDone_OAS.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
-            buttonDone_OAS.ForeColor = Color.White;
             buttonDone_OAS.Location = new Point(14, 424);
             buttonDone_OAS.Size = new Size(240, 38);
             buttonDone_OAS.Text = "Выполнить";
-            buttonDone_OAS.UseVisualStyleBackColor = false;
+            buttonDone_OAS.UseVisualStyleBackColor = true;
             buttonDone_OAS.Click += buttonDone_OAS_Click;
             // buttonOpenFile_OAS
-            buttonOpenFile_OAS.BackColor = Color.FromArgb(70, 130, 180);
-            buttonOpenFile_OAS.FlatStyle = FlatStyle.Flat;
-            buttonOpenFile_OAS.FlatAppearance.BorderSize = 0;
             buttonOpenFile_OAS.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
-            buttonOpenFile_OAS.ForeColor = Color.White;
             buttonOpenFile_OAS.Location = new Point(268, 424);
             buttonOpenFile_OAS.Size = new Size(240, 38);
             buttonOpenFile_OAS.Text = "Выбрать файл";
-            buttonOpenFile_OAS.UseVisualStyleBackColor = false;
+            buttonOpenFile_OAS.UseVisualStyleBackColor = true;
             buttonOpenFile_OAS.Click += buttonOpenFile_OAS_Click;
             // buttonHelp_OAS
-            buttonHelp_OAS.BackColor = Color.DimGray;
-            buttonHelp_OAS.FlatStyle = FlatStyle.Flat;
-            buttonHelp_OAS.FlatAppearance.BorderSize = 0;
             buttonHelp_OAS.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
-            buttonHelp_OAS.ForeColor = Color.White;
             buttonHelp_OAS.Location = new Point(624, 424);
             buttonHelp_OAS.Size = new Size(150, 38);
             buttonHelp_OAS.Text = "Справка";
-            buttonHelp_OAS.UseVisualStyleBackColor = false;
+            buttonHelp_OAS.UseVisualStyleBackColor = true;
             buttonHelp_OAS.Click += buttonHelp_OAS_Click;
             // FormMain
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.WhiteSmoke;
             ClientSize = new Size(788, 478);
             Controls.Add(buttonHelp_OAS);
             Controls.Add(buttonOpenFile_OAS);
