@@ -25,7 +25,7 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task0.V5
 
         private void textBoxVarX_OAS_KeyPress(object sender, KeyPressEventArgs e)
         {
-            if (!char.IsDigit(e.KeyChar) && e.KeyChar != '-' && e.KeyChar != 8)
+            if ((e.KeyChar <= 47 || e.KeyChar >= 58) && (e.KeyChar != '.') && (e.KeyChar != 8))
             {
                 e.Handled = true;
             }
@@ -33,7 +33,42 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task0.V5
 
         private void buttonHelp_OAS_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Таск 0 выполнил студент группы ПИНб-26-1 Олонцев А. С.", "Сообщение", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show("Таск 0 выполнил студент группы ПИНб-26-1 Олонцев Андрей Сергеевич", "Сообщение", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        }
+
+        private void labelVarX_OAS_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void groupBoxOutput_OAS_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+        private void FormMain_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBoxResult_OAS_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBoxVarX_OAS_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void labelTask_OAS_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

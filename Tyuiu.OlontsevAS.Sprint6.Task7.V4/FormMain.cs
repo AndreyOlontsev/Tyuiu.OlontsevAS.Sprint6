@@ -94,5 +94,10 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task7.V4
         {
             MessageBox.Show("Таск 7 выполнил студент группы ПИНб-26-1 Олонцев А. С.", "Сообщение", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
+
+        private void labelTask_OAS_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
