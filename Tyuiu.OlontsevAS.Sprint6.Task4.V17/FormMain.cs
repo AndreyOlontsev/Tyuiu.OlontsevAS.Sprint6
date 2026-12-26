@@ -43,9 +43,17 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task4.V17
         {
             try
             {
-                string path = Path.Combine(Path.GetTempPath(), "OutPutFileTask4V17.txt");
+                string path = $@"{Directory.GetCurrentDirectory()}\OutPutFileTask4V17.txt";
                 File.WriteAllText(path, textBoxResult_OAS.Text);
-                MessageBox.Show($"Файл сохранён:\n{path}", "Сохранение", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                DialogResult dialogResult = MessageBox.Show("Файл " + path + " сохранен успешно!\n Открыть его в блокноте?", "Сообщение", MessageBoxButtons.YesNo, MessageBoxIcon.Information);
+                if (dialogResult == DialogResult.Yes)
+                {
+                    System.Diagnostics.Process txt = new System.Diagnostics.Process();
+                    txt.StartInfo.FileName = "notepad.exe";
+                    txt.StartInfo.Arguments = path;
+                    txt.Start();
+                }
+
             }
             catch
             {
@@ -55,7 +63,22 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task4.V17
 
         private void buttonHelp_OAS_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Таск 4 выполнил студент группы ПИНб-26-1 Олонцев А. С.", "Сообщение", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show("Таск 4 выполнил студент группы ПИНб-26-1 Олонцев Андрей Сергеевич", "Сообщение", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        }
+
+        private void FormMain_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void labelTask_OAS_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void splitter1_SplitterMoved(object sender, SplitterEventArgs e)
+        {
+
         }
     }
 }
