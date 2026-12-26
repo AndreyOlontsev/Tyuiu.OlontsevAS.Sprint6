@@ -9,6 +9,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="HIC.System.Windows.Forms.DataVisualization" Version="1.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\Tyuiu.OlontsevAS.Sprint6.Task2.V22.Lib\Tyuiu.OlontsevAS.Sprint6.Task2.V22.Lib.csproj" />
   </ItemGroup>
 
