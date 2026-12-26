@@ -51,7 +51,17 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task3.V13
 
         private void buttonHelp_OAS_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Таск 3 выполнил студент группы ПИНб-26-1 Олонцев А. С.", "Сообщение", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show("Таск 3 выполнил студент группы ПИНб-26-1 Олонцев Андрей Сергеевич", "Сообщение", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        }
+
+        private void labelTask_OAS_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void dataGridViewResult_OAS_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
         }
     }
 }

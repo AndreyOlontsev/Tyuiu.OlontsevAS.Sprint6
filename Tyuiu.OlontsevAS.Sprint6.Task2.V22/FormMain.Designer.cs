@@ -54,7 +54,7 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task2.V22
             labelTask_OAS.Size = new Size(548, 291);
             labelTask_OAS.TabIndex = 0;
             labelTask_OAS.Text = "Табулировать функцию F(x) = (2x - 3) / (cos(x) + x) + 5 на диапазоне [-5; 5] с шагом 1. При делении на ноль вернуть 0. Вывести значения в DataGridView, округлить до двух знаков.";
-            
+            labelTask_OAS.Click += labelTask_OAS_Click;
             // 
             // groupBoxInput_OAS
             // 
@@ -81,7 +81,6 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task2.V22
             labelStart_OAS.Size = new Size(88, 20);
             labelStart_OAS.TabIndex = 0;
             labelStart_OAS.Text = "Старт шага:";
-            
             // 
             // labelStop_OAS
             // 

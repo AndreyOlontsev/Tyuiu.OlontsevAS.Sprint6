@@ -63,6 +63,9 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task2.V22
             MessageBox.Show("Таск 2 выполнил студент группы ПИНб-26-1 Олонцев Андрей Сергеевич", "Сообщение", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
+        private void labelTask_OAS_Click(object sender, EventArgs e)
+        {
 
+        }
     }
 }
