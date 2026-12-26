@@ -32,7 +32,22 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task6.V12
 
         private void buttonHelp_OAS_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Таск 6 выполнил студент группы ПИНб-26-1 Олонцев А. С.", "Сообщение", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show("Таск 6 выполнил студент группы ПИНб-26-1 Олонцев Андрей Сергеевич", "Сообщение", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        }
+
+        private void groupBoxTask_OAS_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+        private void tableLayoutPanel1_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void textBoxOut_OAS_TextChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

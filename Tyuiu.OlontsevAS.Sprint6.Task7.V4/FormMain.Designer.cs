@@ -46,7 +46,7 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task7.V4
             panelTop_OAS.Margin = new Padding(3, 4, 3, 4);
             panelTop_OAS.Name = "panelTop_OAS";
             panelTop_OAS.Padding = new Padding(14, 13, 14, 8);
-            panelTop_OAS.Size = new Size(1010, 157);
+            panelTop_OAS.Size = new Size(1010, 180);
             panelTop_OAS.TabIndex = 1;
             // 
             // groupBoxTask_OAS
@@ -58,10 +58,11 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task7.V4
             groupBoxTask_OAS.Margin = new Padding(3, 4, 3, 4);
             groupBoxTask_OAS.Name = "groupBoxTask_OAS";
             groupBoxTask_OAS.Padding = new Padding(3, 4, 3, 4);
-            groupBoxTask_OAS.Size = new Size(561, 136);
+            groupBoxTask_OAS.Size = new Size(529, 159);
             groupBoxTask_OAS.TabIndex = 0;
             groupBoxTask_OAS.TabStop = false;
             groupBoxTask_OAS.Text = "Условие";
+            groupBoxTask_OAS.Enter += groupBoxTask_OAS_Enter;
             // 
             // labelTask_OAS
             // 
@@ -70,7 +71,7 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task7.V4
             labelTask_OAS.Location = new Point(3, 26);
             labelTask_OAS.Name = "labelTask_OAS";
             labelTask_OAS.Padding = new Padding(7, 3, 7, 3);
-            labelTask_OAS.Size = new Size(555, 106);
+            labelTask_OAS.Size = new Size(523, 129);
             labelTask_OAS.TabIndex = 0;
             labelTask_OAS.Text = "Загрузить матрицу из InPutFileTask7V4.csv в dataGridViewIn. Во второй строке заменить числа, кратные 4, на 4. Вывести в dataGridViewOut и сохранить в OutPutFileTask7.csv.";
             labelTask_OAS.Click += labelTask_OAS_Click;
@@ -82,61 +83,66 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task7.V4
             flowLayoutPanelButtons_OAS.Controls.Add(buttonSaveFile_OAS);
             flowLayoutPanelButtons_OAS.Controls.Add(buttonHelp_OAS);
             flowLayoutPanelButtons_OAS.Dock = DockStyle.Right;
-            flowLayoutPanelButtons_OAS.Location = new Point(575, 13);
+            flowLayoutPanelButtons_OAS.Location = new Point(543, 13);
             flowLayoutPanelButtons_OAS.Margin = new Padding(3, 4, 3, 4);
             flowLayoutPanelButtons_OAS.Name = "flowLayoutPanelButtons_OAS";
             flowLayoutPanelButtons_OAS.Padding = new Padding(11, 19, 0, 0);
-            flowLayoutPanelButtons_OAS.Size = new Size(421, 136);
+            flowLayoutPanelButtons_OAS.Size = new Size(453, 159);
             flowLayoutPanelButtons_OAS.TabIndex = 1;
+            flowLayoutPanelButtons_OAS.Paint += flowLayoutPanelButtons_OAS_Paint;
             // 
             // buttonOpenFile_OAS
             // 
+            buttonOpenFile_OAS.BackColor = Color.IndianRed;
             buttonOpenFile_OAS.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             buttonOpenFile_OAS.Location = new Point(16, 24);
-            buttonOpenFile_OAS.Margin = new Padding(5, 5, 5, 5);
+            buttonOpenFile_OAS.Margin = new Padding(5);
             buttonOpenFile_OAS.Name = "buttonOpenFile_OAS";
-            buttonOpenFile_OAS.Size = new Size(194, 45);
+            buttonOpenFile_OAS.Size = new Size(100, 100);
             buttonOpenFile_OAS.TabIndex = 0;
             buttonOpenFile_OAS.Text = "Открыть файл";
-            buttonOpenFile_OAS.UseVisualStyleBackColor = true;
+            buttonOpenFile_OAS.UseVisualStyleBackColor = false;
             buttonOpenFile_OAS.Click += buttonOpenFile_OAS_Click;
             // 
             // buttonDone_OAS
             // 
+            buttonDone_OAS.BackColor = Color.Salmon;
             buttonDone_OAS.Enabled = false;
-            buttonDone_OAS.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            buttonDone_OAS.Location = new Point(220, 24);
-            buttonDone_OAS.Margin = new Padding(5, 5, 5, 5);
+            buttonDone_OAS.Font = new Font("Segoe UI", 7.8F, FontStyle.Bold, GraphicsUnit.Point, 204);
+            buttonDone_OAS.Location = new Point(126, 24);
+            buttonDone_OAS.Margin = new Padding(5);
             buttonDone_OAS.Name = "buttonDone_OAS";
-            buttonDone_OAS.Size = new Size(194, 45);
+            buttonDone_OAS.Size = new Size(100, 100);
             buttonDone_OAS.TabIndex = 1;
             buttonDone_OAS.Text = "Выполнить";
-            buttonDone_OAS.UseVisualStyleBackColor = true;
+            buttonDone_OAS.UseVisualStyleBackColor = false;
             buttonDone_OAS.Click += buttonDone_OAS_Click;
             // 
             // buttonSaveFile_OAS
             // 
+            buttonSaveFile_OAS.BackColor = Color.LightSteelBlue;
             buttonSaveFile_OAS.Enabled = false;
-            buttonSaveFile_OAS.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            buttonSaveFile_OAS.Location = new Point(16, 79);
-            buttonSaveFile_OAS.Margin = new Padding(5, 5, 5, 5);
+            buttonSaveFile_OAS.Font = new Font("Segoe UI", 7.8F, FontStyle.Bold, GraphicsUnit.Point, 204);
+            buttonSaveFile_OAS.Location = new Point(236, 24);
+            buttonSaveFile_OAS.Margin = new Padding(5);
             buttonSaveFile_OAS.Name = "buttonSaveFile_OAS";
-            buttonSaveFile_OAS.Size = new Size(194, 45);
+            buttonSaveFile_OAS.Size = new Size(100, 100);
             buttonSaveFile_OAS.TabIndex = 2;
             buttonSaveFile_OAS.Text = "Сохранить файл";
-            buttonSaveFile_OAS.UseVisualStyleBackColor = true;
+            buttonSaveFile_OAS.UseVisualStyleBackColor = false;
             buttonSaveFile_OAS.Click += buttonSaveFile_OAS_Click;
             // 
             // buttonHelp_OAS
             // 
+            buttonHelp_OAS.BackColor = Color.YellowGreen;
             buttonHelp_OAS.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            buttonHelp_OAS.Location = new Point(220, 79);
-            buttonHelp_OAS.Margin = new Padding(5, 5, 5, 5);
+            buttonHelp_OAS.Location = new Point(346, 24);
+            buttonHelp_OAS.Margin = new Padding(5);
             buttonHelp_OAS.Name = "buttonHelp_OAS";
-            buttonHelp_OAS.Size = new Size(194, 45);
+            buttonHelp_OAS.Size = new Size(100, 100);
             buttonHelp_OAS.TabIndex = 3;
             buttonHelp_OAS.Text = "Справка";
-            buttonHelp_OAS.UseVisualStyleBackColor = true;
+            buttonHelp_OAS.UseVisualStyleBackColor = false;
             buttonHelp_OAS.Click += buttonHelp_OAS_Click;
             // 
             // tableLayoutPanelGrids_OAS
@@ -147,13 +153,13 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task7.V4
             tableLayoutPanelGrids_OAS.Controls.Add(groupBoxIn_OAS, 0, 0);
             tableLayoutPanelGrids_OAS.Controls.Add(groupBoxOut_OAS, 1, 0);
             tableLayoutPanelGrids_OAS.Dock = DockStyle.Fill;
-            tableLayoutPanelGrids_OAS.Location = new Point(0, 157);
+            tableLayoutPanelGrids_OAS.Location = new Point(0, 180);
             tableLayoutPanelGrids_OAS.Margin = new Padding(3, 4, 3, 4);
             tableLayoutPanelGrids_OAS.Name = "tableLayoutPanelGrids_OAS";
             tableLayoutPanelGrids_OAS.Padding = new Padding(9, 0, 9, 13);
             tableLayoutPanelGrids_OAS.RowCount = 1;
             tableLayoutPanelGrids_OAS.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
-            tableLayoutPanelGrids_OAS.Size = new Size(1010, 526);
+            tableLayoutPanelGrids_OAS.Size = new Size(1010, 503);
             tableLayoutPanelGrids_OAS.TabIndex = 0;
             // 
             // groupBoxIn_OAS
@@ -162,13 +168,14 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task7.V4
             groupBoxIn_OAS.Dock = DockStyle.Fill;
             groupBoxIn_OAS.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
             groupBoxIn_OAS.Location = new Point(14, 5);
-            groupBoxIn_OAS.Margin = new Padding(5, 5, 5, 5);
+            groupBoxIn_OAS.Margin = new Padding(5);
             groupBoxIn_OAS.Name = "groupBoxIn_OAS";
             groupBoxIn_OAS.Padding = new Padding(3, 4, 3, 4);
-            groupBoxIn_OAS.Size = new Size(486, 503);
+            groupBoxIn_OAS.Size = new Size(486, 480);
             groupBoxIn_OAS.TabIndex = 0;
             groupBoxIn_OAS.TabStop = false;
-            groupBoxIn_OAS.Text = "Входная матрица";
+            groupBoxIn_OAS.Text = "Ввод:";
+            groupBoxIn_OAS.Enter += groupBoxIn_OAS_Enter;
             // 
             // dataGridViewIn_OAS
             // 
@@ -186,7 +193,7 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task7.V4
             dataGridViewIn_OAS.ReadOnly = true;
             dataGridViewIn_OAS.RowHeadersVisible = false;
             dataGridViewIn_OAS.RowHeadersWidth = 51;
-            dataGridViewIn_OAS.Size = new Size(480, 473);
+            dataGridViewIn_OAS.Size = new Size(480, 450);
             dataGridViewIn_OAS.TabIndex = 0;
             // 
             // groupBoxOut_OAS
@@ -195,13 +202,13 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task7.V4
             groupBoxOut_OAS.Dock = DockStyle.Fill;
             groupBoxOut_OAS.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
             groupBoxOut_OAS.Location = new Point(510, 5);
-            groupBoxOut_OAS.Margin = new Padding(5, 5, 5, 5);
+            groupBoxOut_OAS.Margin = new Padding(5);
             groupBoxOut_OAS.Name = "groupBoxOut_OAS";
             groupBoxOut_OAS.Padding = new Padding(3, 4, 3, 4);
-            groupBoxOut_OAS.Size = new Size(486, 503);
+            groupBoxOut_OAS.Size = new Size(486, 480);
             groupBoxOut_OAS.TabIndex = 1;
             groupBoxOut_OAS.TabStop = false;
-            groupBoxOut_OAS.Text = "Выходная матрица";
+            groupBoxOut_OAS.Text = "Вывод:";
             // 
             // dataGridViewOut_OAS
             // 
@@ -219,16 +226,18 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task7.V4
             dataGridViewOut_OAS.ReadOnly = true;
             dataGridViewOut_OAS.RowHeadersVisible = false;
             dataGridViewOut_OAS.RowHeadersWidth = 51;
-            dataGridViewOut_OAS.Size = new Size(480, 473);
+            dataGridViewOut_OAS.Size = new Size(480, 450);
             dataGridViewOut_OAS.TabIndex = 0;
             // 
             // openFileDialogTask_OAS
             // 
             openFileDialogTask_OAS.Filter = "CSV файлы (*.csv)|*.csv|Все файлы (*.*)|*.*";
+            openFileDialogTask_OAS.FileOk += openFileDialogTask_OAS_FileOk;
             // 
             // saveFileDialogMatrix_OAS
             // 
             saveFileDialogMatrix_OAS.Filter = "CSV файлы (*.csv)|*.csv|Все файлы (*.*)|*.*";
+            saveFileDialogMatrix_OAS.FileOk += saveFileDialogMatrix_OAS_FileOk;
             // 
             // FormMain
             // 
@@ -241,7 +250,7 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task7.V4
             MinimumSize = new Size(866, 544);
             Name = "FormMain";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "Спринт #6 | Выполнил: Олонцев А. С. | ПИНб-26-1";
+            Text = "Спринт 6 | Таск 7  | Вариант 4 | Олонцев А.С.";
             panelTop_OAS.ResumeLayout(false);
             groupBoxTask_OAS.ResumeLayout(false);
             flowLayoutPanelButtons_OAS.ResumeLayout(false);

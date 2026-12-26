@@ -18,15 +18,15 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task7.V4
                 .Where(l => !string.IsNullOrWhiteSpace(l))
                 .ToArray();
             int rows = lines.Length;
-            int cols = lines[0].Split(';').Length;
-            int[,] data = new int[rows, cols];
+            int columns = lines[0].Split(';').Length;
+            int[,] data = new int[rows, columns];
 
-            for (int i = 0; i < rows; i++)
+            for (int r = 0; r < rows; r++)
             {
-                string[] parts = lines[i].Split(';');
-                for (int j = 0; j < cols; j++)
+                string[] parts = lines[r].Split(';');
+                for (int c = 0; c < columns; c++)
                 {
-                    data[i, j] = Convert.ToInt32(parts[j].Trim());
+                    data[r, c] = Convert.ToInt32(parts[c].Trim());
                 }
             }
             return data;
@@ -35,14 +35,14 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task7.V4
         private void FillGrid(DataGridView grid, int[,] data)
         {
             int rows = data.GetLength(0);
-            int cols = data.GetLength(1);
-            grid.ColumnCount = cols;
+            int columns = data.GetLength(1);
+            grid.ColumnCount = columns;
             grid.RowCount = rows;
-            for (int i = 0; i < rows; i++)
+            for (int r = 0; r < rows; r++)
             {
-                for (int j = 0; j < cols; j++)
+                for (int c = 0; c < columns; c++)
                 {
-                    grid.Rows[i].Cells[j].Value = data[i, j];
+                    grid.Rows[r].Cells[c].Value = data[r, c];
                 }
             }
         }
@@ -74,14 +74,14 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task7.V4
             if (saveFileDialogMatrix_OAS.ShowDialog() == DialogResult.OK)
             {
                 int rows = dataGridViewOut_OAS.RowCount;
-                int cols = dataGridViewOut_OAS.ColumnCount;
+                int columns = dataGridViewOut_OAS.ColumnCount;
                 List<string> lines = new List<string>();
-                for (int i = 0; i < rows; i++)
+                for (int r = 0; r < rows; r++)
                 {
-                    string[] rowVals = new string[cols];
-                    for (int j = 0; j < cols; j++)
+                    string[] rowVals = new string[columns];
+                    for (int c = 0; c < columns; c++)
                     {
-                        rowVals[j] = Convert.ToString(dataGridViewOut_OAS.Rows[i].Cells[j].Value) ?? "";
+                        rowVals[c] = Convert.ToString(dataGridViewOut_OAS.Rows[r].Cells[c].Value) ?? "";
                     }
                     lines.Add(string.Join(";", rowVals));
                 }
@@ -92,10 +92,35 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task7.V4
 
         private void buttonHelp_OAS_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Таск 7 выполнил студент группы ПИНб-26-1 Олонцев А. С.", "Сообщение", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show("Таск 7 выполнил студент группы ПИНб-26-1 Олонцев Андрей Сергеевич", "Сообщение", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
         private void labelTask_OAS_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void groupBoxIn_OAS_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+        private void groupBoxTask_OAS_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+        private void flowLayoutPanelButtons_OAS_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void saveFileDialogMatrix_OAS_FileOk(object sender, System.ComponentModel.CancelEventArgs e)
+        {
+
+        }
+
+        private void openFileDialogTask_OAS_FileOk(object sender, System.ComponentModel.CancelEventArgs e)
         {
 
         }

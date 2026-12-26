@@ -6,29 +6,29 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task7.V4.Lib
     {
         public int[,] GetMatrix(string path)
         {
-            string[] lines = File.ReadAllLines(path)
-                .Where(l => !string.IsNullOrWhiteSpace(l))
-                .ToArray();
+            string[] lines = File.ReadAllLines(path);
+                
             int rows = lines.Length;
-            int cols = lines[0].Split(';').Length;
-            int[,] matrix = new int[rows, cols];
+            int columns = lines[0].Split(';').Length;
+            int[,] matrix = new int[rows, columns];
 
-            for (int i = 0; i < rows; i++)
+            for (int r = 0; r < rows; r++)
             {
-                string[] values = lines[i].Split(';');
-                for (int j = 0; j < cols; j++)
+                string[] values = lines[r].Split(';');
+                for (int c = 0; c < columns; c++)
                 {
-                    matrix[i, j] = Convert.ToInt32(values[j].Trim());
+                    matrix[r, c] = Convert.ToInt32(values[c]);
                 }
             }
+            int xRow = 1;
 
-            if (rows > 1)
+            if (rows > xRow)
             {
-                for (int j = 0; j < cols; j++)
+                for (int c = 0; c < columns; c++)
                 {
-                    if (matrix[1, j] % 4 == 0)
+                    if (matrix[xRow, c] % 4 == 0)
                     {
-                        matrix[1, j] = 4;
+                        matrix[xRow, c] = 4;
                     }
                 }
             }
