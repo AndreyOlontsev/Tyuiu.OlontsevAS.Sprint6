@@ -11,10 +11,12 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task5.V7
         }
 
         DataService ds = new DataService();
-        string path = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "InPutFileTask5V7.txt");
+        string path = @"C:\Users\andre\source\repos\Tyuiu.OlontsevAS.Sprint6\Tyuiu.OlontsevAS.Sprint6.Task5.V7\InPutFileTask5V7.txt";
 
         private void buttonDone_OAS_Click(object sender, EventArgs e)
         {
+            
+
             try
             {
                 double[] nums = ds.LoadFromDataFile(path);
@@ -47,7 +49,12 @@ namespace Tyuiu.OlontsevAS.Sprint6.Task5.V7
 
         private void buttonHelp_OAS_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Таск 5 выполнил студент группы ПИНб-26-1 Олонцев А. С.", "Сообщение", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show("Таск 5 выполнил студент группы ПИНб-26-1 Олонцев Андрей Сергеевич", "Сообщение", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        }
+
+        private void labelTask_OAS_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
